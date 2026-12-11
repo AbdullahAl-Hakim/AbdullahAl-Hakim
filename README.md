@@ -36,8 +36,6 @@ I'm **Hakim**, a software engineering student (XII RPL, SMKN 4) and **Full-Stack
 | **The Quintilum** | 3D web & Android horror game featuring P2P multiplayer via PeerJS, custom 3D environments, and Capacitor Android packaging. | `Three.js` `TypeScript` `React` `PeerJS` `Capacitor` | [Repo](https://github.com/AbdullahAl-Hakim/The-Quintilum) |
 | **Interactive Portfolio** | Personal web portfolio crafted with interactive UI elements, custom animations, and clean typography. | `TypeScript` `React` `Vite` | [Repo](https://github.com/AbdullahAl-Hakim/Portofolio) |
 | **Sonata (Music App)** | Full-stack personal music player monorepo for Web & Android APK with a shared TypeScript client and Python FastAPI streaming backend. | `React` `React Native` `Expo` `FastAPI` `TypeScript` `Python` | *In Development* |
-| **Pet Assistant** | Interactive mobile companion & assistant app for Android/iOS with local SQLite storage and secure keychain persistence. | `React Native` `TypeScript` `SQLite` | *In Development* |
-| **Live2D Web Avatar Studio** | Browser-based Live2D avatar rigging & animation studio with mouse/webcam tracking, interactive expressions, and Python HD asset-rigging tools. | `HTML5 Canvas` `JavaScript` `Python` | *In Development* |
 
 ---
 
