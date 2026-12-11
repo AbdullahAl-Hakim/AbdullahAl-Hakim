@@ -58,17 +58,13 @@ I'm **Hakim**, a software engineering student (XII RPL, SMKN 4) and **Full-Stack
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=AbdullahAl-Hakim&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&include_all_commits=true&count_private=true" alt="Hakim's GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=AbdullahAl-Hakim&theme=tokyonight&hide_border=true&background=0D1117" alt="Hakim's GitHub Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullahAl-Hakim&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8" alt="Hakim's Top Languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbdullahAl-Hakim/AbdullahAl-Hakim/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbdullahAl-Hakim/AbdullahAl-Hakim/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/AbdullahAl-Hakim/AbdullahAl-Hakim/output/github-contribution-grid-snake.svg" />
-  </picture>
+  <img height="165" src="https://streak-stats.demolab.com?user=AbdullahAl-Hakim&theme=tokyonight&hide_border=true&background=0D1117" alt="Hakim's GitHub Streak" />
 </div>
 
 ---
