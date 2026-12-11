@@ -33,9 +33,11 @@ I'm **Hakim**, a software engineering student (XII RPL, SMKN 4) and **Full-Stack
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **RIMBA Sniper 3D** | 3D hunting & ballistics game with gravity, wind physics, bullet-cam, 3 biomes, 3D rifle workshop, PWA offline support, and automated Android APK builds. | `Three.js` `TypeScript` `React` `PWA` `Capacitor` | [Play Web](https://sniper-hunter-game.vercel.app) · [APK](https://github.com/AbdullahAl-Hakim/Sniper-Hunter-Game/releases/latest/download/rimba-sniper-hunter.apk) · [Repo](https://github.com/AbdullahAl-Hakim/Sniper-Hunter-Game) |
-| **GymTracker** | Offline-first Android workout tracker with exercise library, rest timer notifications, weekly analytics, personal record detection, and SQLite backup/restore. | `React Native` `TypeScript` `SQLite` `Notifee` | *Mobile Project* |
+| **The Quintilum** | 3D web & Android horror game featuring P2P multiplayer via PeerJS, custom 3D environments, and Capacitor Android packaging. | `Three.js` `TypeScript` `React` `PeerJS` `Capacitor` | [Repo](https://github.com/AbdullahAl-Hakim/The-Quintilum) |
 | **Interactive Portfolio** | Personal web portfolio crafted with interactive UI elements, custom animations, and clean typography. | `TypeScript` `React` `Vite` | [Repo](https://github.com/AbdullahAl-Hakim/Portofolio) |
-| **Open-Source & Collaborative Work** | Contributions across multi-terminal workspace UI ([Shumora](https://github.com/AbdullahAl-Hakim/Shumora)), Python tooling ([DoomScroll](https://github.com/AbdullahAl-Hakim/DoomScroll)), and web experiments ([FIFTY-FOLD](https://github.com/AbdullahAl-Hakim/FIFTY-FOLD)). | `TypeScript` `Python` `HTML` | [Repositories](https://github.com/AbdullahAl-Hakim?tab=repositories) |
+| **Sonata (Music App)** | Full-stack personal music player monorepo for Web & Android APK with a shared TypeScript client and Python FastAPI streaming backend. | `React` `React Native` `Expo` `FastAPI` `TypeScript` `Python` | *In Development* |
+| **Pet Assistant** | Interactive mobile companion & assistant app for Android/iOS with local SQLite storage and secure keychain persistence. | `React Native` `TypeScript` `SQLite` | *In Development* |
+| **Live2D Web Avatar Studio** | Browser-based Live2D avatar rigging & animation studio with mouse/webcam tracking, interactive expressions, and Python HD asset-rigging tools. | `HTML5 Canvas` `JavaScript` `Python` | *In Development* |
 
 ---
 
