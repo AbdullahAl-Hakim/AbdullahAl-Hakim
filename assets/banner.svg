@@ -1,0 +1,77 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="60%" stop-color="#111824" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(770 40) rotate(135) scale(290 220)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#58A6FF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(110 210) rotate(-25) scale(240 160)">
+      <stop offset="0%" stop-color="#3FB950" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accentLine" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8B949E" fill-opacity="0.16" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="899" height="219" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base & ambient gradients -->
+    <rect width="900" height="220" fill="url(#bg)" />
+    <rect width="900" height="220" fill="url(#dots)" />
+    <rect width="900" height="220" fill="url(#glowRight)" />
+    <rect width="900" height="220" fill="url(#glowLeft)" />
+
+    <!-- Subtle decorative code/architecture card on right -->
+    <g opacity="0.88">
+      <rect x="650" y="34" width="212" height="152" rx="12" fill="#0D1117" fill-opacity="0.72" stroke="#30363D" stroke-width="1" />
+      <circle cx="670" cy="52" r="4" fill="#FF5F56" fill-opacity="0.85" />
+      <circle cx="684" cy="52" r="4" fill="#FFBD2E" fill-opacity="0.85" />
+      <circle cx="698" cy="52" r="4" fill="#27C93F" fill-opacity="0.85" />
+      <line x1="650" y1="68" x2="862" y2="68" stroke="#21262D" stroke-width="1" />
+
+      <text x="668" y="92" fill="#79C0FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">const</text>
+      <text x="708" y="92" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">hakim = {</text>
+      <text x="680" y="112" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">role:</text>
+      <text x="719" y="112" fill="#A5D6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">'Full-Stack'</text>
+      <text x="680" y="131" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">focus:</text>
+      <text x="726" y="131" fill="#A5D6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">'Web · Mobile'</text>
+      <text x="680" y="150" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">os:</text>
+      <text x="705" y="150" fill="#7EE787" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">'Linux'</text>
+      <text x="668" y="170" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">}</text>
+    </g>
+
+    <!-- Status pill -->
+    <rect x="44" y="34" width="164" height="26" rx="13" fill="#3FB950" fill-opacity="0.12" stroke="#3FB950" stroke-opacity="0.35" stroke-width="1" />
+    <circle cx="60" cy="47" r="4" fill="#3FB950" />
+    <text x="72" y="51" fill="#7EE787" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Open to collaborate</text>
+
+    <!-- Main Name & Subtitle -->
+    <text x="44" y="110" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.6">Abdullah Al-Hakim</text>
+
+    <rect x="44" y="124" width="180" height="2.5" rx="1.25" fill="url(#accentLine)" />
+
+    <text x="44" y="152" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">Full-Stack Developer  ·  Web, Mobile &amp; Interactive 3D</text>
+
+    <text x="44" y="182" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Banjarmasin, Indonesia  ·  Building clean software that feels alive</text>
+  </g>
+
+  <!-- Outer hairline border -->
+  <rect x="0.5" y="0.5" width="899" height="219" rx="16" stroke="#30363D" stroke-width="1" />
+</svg>

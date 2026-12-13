@@ -1,7 +1,15 @@
-# Abdullah Al-Hakim
+<div align="center">
+  <img src="assets/banner.svg" alt="Abdullah Al-Hakim — Full-Stack Developer" width="100%" />
 
-**Full-Stack Developer** — Web, Mobile & Interactive 3D  
-Banjarmasin, Indonesia · [abdullahalhakim555@gmail.com](mailto:abdullahalhakim555@gmail.com) · Open to collaborate
+  <p>
+    <a href="mailto:abdullahalhakim555@gmail.com">
+      <img src="https://img.shields.io/badge/Email-abdullahalhakim555%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
+    </a>
+    <a href="https://github.com/AbdullahAl-Hakim/Sonata/releases/latest">
+      <img src="https://img.shields.io/badge/Latest%20Release-Sonata%20APK-161B22?style=flat-square&logo=android&logoColor=3DDC84" alt="Sonata Latest APK" />
+    </a>
+  </p>
+</div>
 
 ---
 
@@ -24,4 +32,15 @@ I'm **Hakim**, a software engineering student (XII RPL, SMKN 4 Banjarmasin) who 
 
 ### Core Stack
 
-`TypeScript` · `React` · `React Native` · `Laravel` · `Go` · `Three.js` · `Linux`
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,laravel,go,threejs,python,linux&perline=7" alt="Core Tech Stack" />
+</div>
+
+---
+
+### GitHub Activity
+
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=AbdullahAl-Hakim&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&include_all_commits=true&count_private=true" alt="Hakim's GitHub Stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullahAl-Hakim&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=7" alt="Hakim's Top Languages" />
+</div>
