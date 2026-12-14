@@ -6,7 +6,7 @@
       <img src="https://img.shields.io/badge/Email-abdullahalhakim555%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
     </a>
     <a href="https://github.com/AbdullahAl-Hakim/Sonata/releases/latest">
-      <img src="https://img.shields.io/badge/Latest%20Release-Sonata%20APK-161B22?style=flat-square&logo=android&logoColor=3DDC84" alt="Sonata Latest APK" />
+      <img src="https://img.shields.io/badge/Latest%20Release-Sonata%20Android%20%26%20Desktop-161B22?style=flat-square&logo=rust&logoColor=F74C00" alt="Sonata Latest Release" />
     </a>
   </p>
 </div>
@@ -23,7 +23,7 @@ I'm **Hakim**, a software engineering student (XII RPL, SMKN 4 Banjarmasin) who 
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Sonata** | Personal music player for Android & Web with offline downloads, on-device ML Kit OCR playlist import, live search, background playback, and automated APK releases. | `React Native` `Expo` `TypeScript` `ML Kit` `FastAPI` | [APK](https://github.com/AbdullahAl-Hakim/Sonata/releases/latest) · [Repo](https://github.com/AbdullahAl-Hakim/Sonata) |
+| **Sonata** | Cross-platform personal music player for Android, Desktop (Rust + Tauri v2), & Web with offline downloads, on-device ML Kit OCR playlist import, and **Sonata Connect** (QR remote control, playback handoff, & 1-account LAN sync). | `Rust` `Tauri` `React Native` `TypeScript` `ML Kit` | [Release](https://github.com/AbdullahAl-Hakim/Sonata/releases/latest) · [Repo](https://github.com/AbdullahAl-Hakim/Sonata) |
 | **RIMBA Sniper 3D** | 3D hunting & ballistics game with wind/gravity physics, bullet-cam, 3 biomes, rifle workshop, PWA offline support, and Android APK builds. | `Three.js` `TypeScript` `React` `PWA` `Capacitor` | [Play](https://sniper-hunter-game.vercel.app) · [APK](https://github.com/AbdullahAl-Hakim/Sniper-Hunter-Game/releases/latest/download/rimba-sniper-hunter.apk) · [Repo](https://github.com/AbdullahAl-Hakim/Sniper-Hunter-Game) |
 | **The Quintilum** | 3D web & Android horror game featuring P2P multiplayer via PeerJS and custom 3D environments. | `Three.js` `TypeScript` `React` `PeerJS` `Capacitor` | [Repo](https://github.com/AbdullahAl-Hakim/The-Quintilum) |
 | **Interactive Portfolio** | Personal web portfolio with custom animations, interactive UI, and clean typography. | `TypeScript` `React` `Vite` | [Repo](https://github.com/AbdullahAl-Hakim/Portofolio) |
@@ -33,7 +33,7 @@ I'm **Hakim**, a software engineering student (XII RPL, SMKN 4 Banjarmasin) who 
 ### Core Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,laravel,go,threejs,python,linux&perline=7" alt="Core Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=ts,react,rust,laravel,go,threejs,python,linux&perline=8" alt="Core Tech Stack" />
 </div>
 
 ---
